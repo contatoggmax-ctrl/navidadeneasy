@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <!-- Outer Cencosud white orbit ring -->
+  <circle cx="128" cy="134" r="110" stroke="#ffffff" stroke-width="11" stroke-linecap="round" stroke-dasharray="595 100" transform="rotate(-52 128 134)"/>
+  <!-- Inner Easy red disc -->
+  <circle cx="128" cy="134" r="100" fill="#e4002b"/>
+  <!-- Top Cencosud orbit node -->
+  <circle cx="152" cy="28" r="24" fill="#ffffff"/>
+  <circle cx="152" cy="28" r="12" fill="#e4002b"/>
+  <!-- "easy" bold yellow wordmark -->
+  <text x="128" y="160" text-anchor="middle" fill="#ffe600" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-weight="900" font-size="82" letter-spacing="-3.5">easy</text>
+  <!-- Signature Easy curved yellow underline swoosh -->
+  <path d="M52 182C86 177 132 175 168 180" stroke="#ffe600" stroke-width="9" stroke-linecap="round"/>
+</svg>
